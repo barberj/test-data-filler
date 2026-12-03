@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Test Data Filler",
+  "version": "1.0.0",
+  "description": "Fill sign-up forms with unique test data on allowed dev domains.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Fill test data (Alt+Shift+F)" },
+  "options_page": "options.html",
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+F" } }
+  }
+}

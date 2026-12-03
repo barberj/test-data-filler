@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Test Data Filler options</title></head>
+<body style="font: 14px system-ui; max-width: 32rem; margin: 2rem">
+  <p>Settings are stored in your Chrome profile (synced), never in the extension source.</p>
+  <label for="domains"><strong>Allowed domains</strong>, one per line (subdomains included)</label>
+  <textarea id="domains" rows="6" style="display: block; width: 100%; margin: .5rem 0 1rem"></textarea>
+  <label for="emailPrefix"><strong>Email prefix</strong> (prefix-YYYYMMDDHHMMSS@example.com)</label>
+  <input id="emailPrefix" style="display: block; width: 100%; margin: .5rem 0 1rem">
+  <label for="password"><strong>Password</strong> (password fields are left empty until set)</label>
+  <input id="password" type="password" autocomplete="off" style="display: block; width: 100%; margin: .5rem 0 1rem">
+  <button id="save">Save</button> <span id="status" role="status"></span>
+  <script src="lib.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
